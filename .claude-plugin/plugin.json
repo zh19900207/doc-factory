@@ -1,0 +1,11 @@
+{
+  "name": "doc-factory",
+  "version": "0.1.0",
+  "description": "可扩展的文档工厂：按文档类型编排多个 subagent，产出结论先行、可视化、格式统一的高质量文档。",
+  "author": {
+    "name": "studylifezy",
+    "email": "studylifezy@gmail.com"
+  },
+  "license": "MIT",
+  "keywords": ["documentation", "subagents", "workflow", "templates", "orchestration"]
+}

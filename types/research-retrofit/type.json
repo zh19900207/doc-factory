@@ -1,0 +1,16 @@
+{
+  "name": "research-retrofit",
+  "title": "调研+改造文档",
+  "description": "针对某个系统/功能在新约束（如引擎升级、架构迁移、底层重构）下的适配：摸清现状 → 定位根因 → 给出方案 → 列改动 → 定验证。适合 bug 适配、迁移问题、技术改造类记录。",
+  "fileNaming": "NNN_标题.md（NNN 为三位递增序号）",
+  "maintainsIndex": true,
+  "indexFiles": [
+    "README.md（该批文档的背景与范围）",
+    "PROGRESS.md（未解决 / 已解决 / Backlog 三张表）"
+  ],
+  "workflow": "workflow.md",
+  "template": "template.md",
+  "constraints": "constraints.md",
+  "checklist": "checklist.md",
+  "agents": ["rr-investigator", "rr-analyst", "rr-author", "rr-reviewer"]
+}

@@ -1,0 +1,9 @@
+# OS / 编辑器
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# 本机私有约定（不入库）
+AGENTS.local.md

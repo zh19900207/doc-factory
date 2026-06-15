@@ -1,0 +1,13 @@
+{
+  "name": "<slug>",
+  "title": "<类型标题>",
+  "description": "<何时选用这个类型>",
+  "fileNaming": "NNN_标题.md",
+  "maintainsIndex": false,
+  "indexFiles": [],
+  "workflow": "workflow.md",
+  "template": "template.md",
+  "constraints": "constraints.md",
+  "checklist": "checklist.md",
+  "agents": ["<slug缩写>-<职责1>", "<slug缩写>-<职责2>"]
+}
